@@ -1,0 +1,9 @@
+# Inputs and outputs are private; publish only scripts and documentation.
+data/
+results/
+*.RData
+*.rds
+*.zip
+发布核对.md
+.Rhistory
+.DS_Store
